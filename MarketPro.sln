@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Doc", "Doc", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Src", "Src", "{9E83AC86-DE95-4A81-855E-0FCBE80C2CAD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Test", "Test", "{7DC96C32-8F0F-429C-BAD9-1600C740350C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Common", "Common", "{BF913C98-BB75-422D-89E3-62008C9EDE8B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{77D4B305-8770-428F-ABD3-BEE141A19569}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastucture", "Infrastucture", "{F79FF9C5-5D89-4DDA-9985-E718081BCDD3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentaion", "Presentaion", "{79517B18-FC4A-4FFA-B19D-7E572F0AB65B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MarketPro.Domain", "MarketPro.Domain\MarketPro.Domain.csproj", "{19C5648E-81EB-4CA4-BBF0-92C2BDEFE43C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{19C5648E-81EB-4CA4-BBF0-92C2BDEFE43C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{19C5648E-81EB-4CA4-BBF0-92C2BDEFE43C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{19C5648E-81EB-4CA4-BBF0-92C2BDEFE43C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{19C5648E-81EB-4CA4-BBF0-92C2BDEFE43C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{BF913C98-BB75-422D-89E3-62008C9EDE8B} = {9E83AC86-DE95-4A81-855E-0FCBE80C2CAD}
+		{77D4B305-8770-428F-ABD3-BEE141A19569} = {9E83AC86-DE95-4A81-855E-0FCBE80C2CAD}
+		{F79FF9C5-5D89-4DDA-9985-E718081BCDD3} = {9E83AC86-DE95-4A81-855E-0FCBE80C2CAD}
+		{79517B18-FC4A-4FFA-B19D-7E572F0AB65B} = {9E83AC86-DE95-4A81-855E-0FCBE80C2CAD}
+		{19C5648E-81EB-4CA4-BBF0-92C2BDEFE43C} = {77D4B305-8770-428F-ABD3-BEE141A19569}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4DEFA0CC-825C-48E8-B8AD-84B4FAC4532A}
+	EndGlobalSection
+EndGlobal
