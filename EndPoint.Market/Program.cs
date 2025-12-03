@@ -1,7 +1,15 @@
+using MarketPro.Application.Context;
+using MarketPro.Persistence.Context;
+using Microsoft.EntityFrameworkCore;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
+
 builder.Services.AddControllersWithViews();
+builder.Services.AddScoped<IDataBaseContext, DataBaseContext>();
+string ConnectionStringDb = "Data Source=PC-1; Initial Catalog=MarketProDb; Integrated Security=True; TrustServerCertificate=True;";
+builder.Services.AddEntityFrameworkSqlServer().AddDbContext<DataBaseContext>(option => option.UseSqlServer(ConnectionStringDb));
 
 var app = builder.Build();
 
