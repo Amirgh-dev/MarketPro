@@ -1,4 +1,5 @@
 using MarketPro.Application.Interfaces.Context;
+using MarketPro.Application.Services.Users.Queries.GetUsers;
 using MarketPro.Persistence.Context;
 using Microsoft.EntityFrameworkCore;
 
@@ -8,6 +9,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllersWithViews();
 builder.Services.AddScoped<IDataBaseContext, DataBaseContext>();
+builder.Services.AddScoped<IGetUserService, GetUserService>();
 string ConnectionStringDb = "Data Source=PC-1; Initial Catalog=MarketProDb; Integrated Security=True; TrustServerCertificate=True;";
 builder.Services.AddEntityFrameworkSqlServer().AddDbContext<DataBaseContext>(option => option.UseSqlServer(ConnectionStringDb));
 

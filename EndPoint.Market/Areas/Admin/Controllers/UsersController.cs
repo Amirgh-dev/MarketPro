@@ -1,13 +1,25 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using MarketPro.Application.Services.Users.Queries.GetUsers;
+using Microsoft.AspNetCore.Mvc;
 
 namespace EndPoint.Market.Areas.Admin.Controllers
 {
     public class UsersController : Controller
     {
-        [Area("Admin")]
-        public IActionResult Index()
+        private readonly IGetUserService _getUserService;
+
+        public UsersController(IGetUserService getUserService)
         {
-            return View();
+            _getUserService = getUserService;
+        }
+
+        [Area("Admin")]
+        public IActionResult Index(string searchKey, int page)
+        {
+            return View(_getUserService.Exsecute(new RequestGetUserDto
+            {
+                SearchKey = searchKey,
+                Page = page
+            }));
         }
     }
 }

@@ -2,6 +2,6 @@
 {
     public interface IGetUserService
     {
-        List<GetUserDto> Exsecute(RequestGetUserDto request);
+        ReslutGetUserDto Exsecute(RequestGetUserDto request);
     }
 }

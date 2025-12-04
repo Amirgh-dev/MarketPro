@@ -11,7 +11,7 @@ namespace MarketPro.Application.Services.Users.Queries.GetUsers
         {
            _context = context; 
         }
-        public List<GetUserDto> Exsecute(RequestGetUserDto request)
+        public ReslutGetUserDto Exsecute(RequestGetUserDto request)
         {
             var users = _context.Users.AsQueryable();
             if (!string.IsNullOrWhiteSpace(request.SearchKey))
@@ -20,12 +20,18 @@ namespace MarketPro.Application.Services.Users.Queries.GetUsers
             }
 
             int rowsCount = 0;
-            return users.ToPaged(request.Page, 20, out rowsCount).Select(p => new GetUserDto
+            var userList = users.ToPaged(request.Page, 20, out rowsCount).Select(p => new GetUserDto
             {
                 Name = p.Name,
                 Email = p.Email,
                 Id = p.Id,
             }).ToList();
+
+            return new ReslutGetUserDto
+            {
+                Rows = rowsCount,
+                Users = userList,
+            };
         }
     }
 }
