@@ -16,7 +16,6 @@
 
   <ItemGroup>
     <Folder Include="Services\Users\Commands\" />
-    <Folder Include="Services\Users\Queries\GetUsers\" />
   </ItemGroup>
 
 </Project>
