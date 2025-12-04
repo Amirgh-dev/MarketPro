@@ -1,4 +1,4 @@
-﻿using MarketPro.Application.Context;
+﻿using MarketPro.Application.Interfaces.Context;
 using MarketPro.Domain.Entities.Users;
 using Microsoft.EntityFrameworkCore;
 using System;

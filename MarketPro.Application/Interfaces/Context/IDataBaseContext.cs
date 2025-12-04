@@ -5,7 +5,7 @@ using System.Collections.Generic;
 using System.Data;
 using System.Text;
 
-namespace MarketPro.Application.Context
+namespace MarketPro.Application.Interfaces.Context
 {
     public interface IDataBaseContext
     {
