@@ -11,6 +11,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\MarketPro.Common\MarketPro.Common.csproj" />
     <ProjectReference Include="..\MarketPro.Domain\MarketPro.Domain.csproj" />
   </ItemGroup>
 
