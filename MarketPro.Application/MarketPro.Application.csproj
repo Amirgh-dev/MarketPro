@@ -15,8 +15,4 @@
     <ProjectReference Include="..\MarketPro.Domain\MarketPro.Domain.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="Services\Users\Commands\" />
-  </ItemGroup>
-
 </Project>
